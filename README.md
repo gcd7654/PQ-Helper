@@ -1,0 +1,2 @@
+# PQ Helper development project
+This is an uncompiled development scaffold, not a completed V1.0 release. No private templates or fixed activation credentials are included. Import the original handoff JSON on-device. The build workflow produces a debug-signed APK. Module-specific drafting, exact mixed-run formatting, full history UI, proper PIN verification, and functional tests remain incomplete. Upload all files including the hidden .github directory; GitHub Actions runs on push or manually.
